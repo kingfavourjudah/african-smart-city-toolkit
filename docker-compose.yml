@@ -1,0 +1,51 @@
+version: "3.9"
+
+services:
+  db:
+    image: postgis/postgis:15-3.3
+    container_name: african_toolkit_db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-african_toolkit}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-changeme}
+      POSTGRES_DB: ${POSTGRES_DB:-smartcity}
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./scripts/init-db.sql:/docker-entrypoint-initdb.d/init.sql
+
+  terrain-processor:
+    build:
+      context: .
+      dockerfile: Dockerfile.python
+    container_name: african_toolkit_terrain
+    volumes:
+      - ./data-samples:/app/data-samples
+      - ./packages/terrain-tools:/app/terrain-tools
+    environment:
+      - DATABASE_URL=postgresql://${POSTGRES_USER:-african_toolkit}:${POSTGRES_PASSWORD:-changeme}@db:5432/${POSTGRES_DB:-smartcity}
+    depends_on:
+      - db
+    command: ["python", "-m", "terrain_tools.server"]
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: african_toolkit_api
+    ports:
+      - "4000:4000"
+    environment:
+      - NODE_ENV=development
+      - DATABASE_URL=postgresql://${POSTGRES_USER:-african_toolkit}:${POSTGRES_PASSWORD:-changeme}@db:5432/${POSTGRES_DB:-smartcity}
+      - PORT=4000
+    volumes:
+      - ./packages:/app/packages
+      - ./data-samples:/app/data-samples
+    depends_on:
+      - db
+    command: ["npm", "run", "dev", "--workspace=packages/api"]
+
+volumes:
+  pgdata:

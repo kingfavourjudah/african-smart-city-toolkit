@@ -1,0 +1,33 @@
+{
+  "name": "@african-smart-city/nigeria-importer",
+  "version": "0.1.0",
+  "description": "Convert Nigerian building and district datasets to GeoJSON, CZML, KML, and 3D Tiles",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint src/**/*.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": ["nigeria", "geojson", "gis", "cesium", "3d-tiles", "importer"],
+  "dependencies": {
+    "proj4": "^2.10.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/proj4": "^2.5.5",
+    "typescript": "^5.4.0",
+    "vitest": "^1.4.0"
+  }
+}

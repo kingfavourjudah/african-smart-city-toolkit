@@ -1,0 +1,27 @@
+{
+  "name": "@african-smart-city/lagos-3d-demo",
+  "version": "0.1.0",
+  "description": "Lagos 3D city demo using CesiumJS and the African Smart City Toolkit",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@african-smart-city/nigeria-importer": "*",
+    "@african-smart-city/osm-cesium": "*",
+    "@african-smart-city/terrain-tools": "*",
+    "cesium": "^1.116.0",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.0",
+    "typescript": "^5.4.0",
+    "vite": "^5.2.0",
+    "vite-plugin-cesium": "^1.3.0"
+  }
+}

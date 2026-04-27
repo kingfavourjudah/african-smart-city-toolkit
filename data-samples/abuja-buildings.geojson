@@ -1,0 +1,87 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [7.4898, 9.0579],
+            [7.4910, 9.0579],
+            [7.4910, 9.0590],
+            [7.4898, 9.0590],
+            [7.4898, 9.0579]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "abuja-bld-001",
+        "state": "abuja",
+        "lga": "Municipal Area Council",
+        "ward": "Central Business District",
+        "buildingType": "government",
+        "floors": 5,
+        "heightM": 22,
+        "source": "sample"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [7.4920, 9.0595],
+            [7.4935, 9.0595],
+            [7.4935, 9.0608],
+            [7.4920, 9.0608],
+            [7.4920, 9.0595]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "abuja-bld-002",
+        "state": "abuja",
+        "lga": "Municipal Area Council",
+        "ward": "Garki",
+        "buildingType": "commercial",
+        "floors": 8,
+        "heightM": 32,
+        "source": "sample"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [7.4940, 9.0610],
+            [7.4955, 9.0610],
+            [7.4955, 9.0622],
+            [7.4940, 9.0622],
+            [7.4940, 9.0610]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "abuja-bld-003",
+        "state": "abuja",
+        "lga": "Municipal Area Council",
+        "ward": "Wuse",
+        "buildingType": "residential",
+        "floors": 2,
+        "heightM": 8,
+        "source": "sample"
+      }
+    }
+  ],
+  "metadata": {
+    "state": "abuja",
+    "featureCount": 3,
+    "bbox": [7.4898, 9.0579, 7.4955, 9.0622],
+    "generatedAt": "2024-01-01T00:00:00Z",
+    "note": "Sample dataset for demonstration. Not real building data."
+  }
+}

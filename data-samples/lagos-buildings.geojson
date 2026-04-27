@@ -1,0 +1,137 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [3.3792, 6.5244],
+            [3.3800, 6.5244],
+            [3.3800, 6.5252],
+            [3.3792, 6.5252],
+            [3.3792, 6.5244]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "lagos-bld-001",
+        "state": "lagos",
+        "lga": "Ikeja",
+        "ward": "Alausa",
+        "buildingType": "commercial",
+        "floors": 4,
+        "heightM": 16,
+        "source": "sample"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [3.3812, 6.5260],
+            [3.3820, 6.5260],
+            [3.3820, 6.5268],
+            [3.3812, 6.5268],
+            [3.3812, 6.5260]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "lagos-bld-002",
+        "state": "lagos",
+        "lga": "Ikeja",
+        "ward": "Alausa",
+        "buildingType": "residential",
+        "floors": 2,
+        "heightM": 7,
+        "source": "sample"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [3.3830, 6.5270],
+            [3.3845, 6.5270],
+            [3.3845, 6.5282],
+            [3.3830, 6.5282],
+            [3.3830, 6.5270]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "lagos-bld-003",
+        "state": "lagos",
+        "lga": "Ikeja",
+        "ward": "Oregun",
+        "buildingType": "industrial",
+        "floors": 1,
+        "heightM": 6,
+        "source": "sample"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [3.3860, 6.5290],
+            [3.3872, 6.5290],
+            [3.3872, 6.5300],
+            [3.3860, 6.5300],
+            [3.3860, 6.5290]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "lagos-bld-004",
+        "state": "lagos",
+        "lga": "Lagos Island",
+        "ward": "Lagos Island I",
+        "buildingType": "commercial",
+        "floors": 10,
+        "heightM": 40,
+        "source": "sample"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [3.3890, 6.5305],
+            [3.3900, 6.5305],
+            [3.3900, 6.5315],
+            [3.3890, 6.5315],
+            [3.3890, 6.5305]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "lagos-bld-005",
+        "state": "lagos",
+        "lga": "Lagos Island",
+        "ward": "Lagos Island II",
+        "buildingType": "residential",
+        "floors": 3,
+        "heightM": 10,
+        "source": "sample"
+      }
+    }
+  ],
+  "metadata": {
+    "state": "lagos",
+    "featureCount": 5,
+    "bbox": [3.3792, 6.5244, 3.3900, 6.5315],
+    "generatedAt": "2024-01-01T00:00:00Z",
+    "note": "Sample dataset for demonstration. Not real building data."
+  }
+}

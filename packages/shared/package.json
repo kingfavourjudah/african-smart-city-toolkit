@@ -1,0 +1,32 @@
+{
+  "name": "@african-smart-city/shared",
+  "version": "0.1.0",
+  "description": "Shared types, country data, and African region helpers for the African Smart City Toolkit",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "vitest run",
+    "lint": "eslint src/**/*.ts",
+    "typecheck": "tsc --noEmit",
+    "export:countries": "node --loader ts-node/esm scripts/export_countries.ts"
+  },
+  "keywords": ["africa", "countries", "iso-3166", "geospatial", "shared"],
+  "dependencies": {
+    "i18n-iso-countries": "^7.11.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0",
+    "vitest": "^1.4.0"
+  }
+}
